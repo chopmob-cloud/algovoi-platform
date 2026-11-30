@@ -35,3 +35,12 @@ verifiable evidence, not a certification.
 BUSL-1.1 with an Additional Use Grant permitting free production use. Converts to Apache-2.0 on
 2030-04-07. See `LICENSE` and `LICENSING.md`. The AlgoVoi name and logo are trademarks; no trademark
 licence is granted.
+
+## Related
+
+<!-- related:begin -->
+- [`AlgoVoi-Platform-Adapters`](https://github.com/chopmob-cloud/AlgoVoi-Platform-Adapters): ecommerce, marketplace and no-code adapters for the gateway
+- [`AlgoVoi-MCP-Server`](https://github.com/chopmob-cloud/AlgoVoi-MCP-Server): the MCP server exposing payment tools to Claude, Cursor and Windsurf
+- [`algovoi-secure-hub`](https://github.com/chopmob-cloud/algovoi-secure-hub): the self-hosted security and trust hub
+- [`algovoi-substrate`](https://github.com/chopmob-cloud/algovoi-substrate): the JCS (RFC 8785) canonicalisation substrate underneath
+<!-- related:end -->
