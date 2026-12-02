@@ -39,9 +39,10 @@ licence is granted.
 ## Related
 
 <!-- related:begin -->
+
 Part of the AlgoVoi **payments** category — [browse the payments category](https://github.com/chopmob-cloud?tab=repositories&q=topic%3Apayments).
 
-- [`AlgoVoi-Platform-Adapters`](https://github.com/chopmob-cloud/AlgoVoi-Platform-Adapters): ecommerce, marketplace and no-code adapters for the gateway
+- [`algovoi-keystone`](https://github.com/chopmob-cloud/algovoi-keystone): the Keystone L2 SDK for building, governing and auditing agent decisions
 - [`AlgoVoi-MCP-Server`](https://github.com/chopmob-cloud/AlgoVoi-MCP-Server): the MCP server exposing payment tools to Claude, Cursor and Windsurf
 - [`algovoi-secure-hub`](https://github.com/chopmob-cloud/algovoi-secure-hub): the self-hosted security and trust hub
 - [`algovoi-substrate`](https://github.com/chopmob-cloud/algovoi-substrate): the JCS (RFC 8785) canonicalisation substrate underneath
