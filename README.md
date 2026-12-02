@@ -40,9 +40,9 @@ licence is granted.
 
 <!-- related:begin -->
 
+
 Part of the AlgoVoi **payments** category — [browse the payments category](https://github.com/chopmob-cloud?tab=repositories&q=topic%3Apayments).
 
-- [`algovoi-keystone`](https://github.com/chopmob-cloud/algovoi-keystone): the Keystone L2 SDK for building, governing and auditing agent decisions
 - [`AlgoVoi-MCP-Server`](https://github.com/chopmob-cloud/AlgoVoi-MCP-Server): the MCP server exposing payment tools to Claude, Cursor and Windsurf
 - [`algovoi-secure-hub`](https://github.com/chopmob-cloud/algovoi-secure-hub): the self-hosted security and trust hub
 - [`algovoi-substrate`](https://github.com/chopmob-cloud/algovoi-substrate): the JCS (RFC 8785) canonicalisation substrate underneath
@@ -50,4 +50,6 @@ Part of the AlgoVoi **payments** category — [browse the payments category](htt
 - [`algovoi-recurr`](https://github.com/chopmob-cloud/algovoi-recurr): Open format and method for AlgoVoi Recurr Tier 2 standing authorities
 - [`ap2-pq-conformance`](https://github.com/chopmob-cloud/ap2-pq-conformance): Joint canonical home for AP2 Post-Quantum cross-scheme conformance fixtures (AlgoVoi + PQSafe)
 - [`elizaos-plugin-algovoi`](https://github.com/chopmob-cloud/elizaos-plugin-algovoi): Multi-chain agent-to-agent (A2A) crypto payments for ElizaOS
+
+_Foundation: [`algovoi-keystone`](https://github.com/chopmob-cloud/algovoi-keystone) (Keystone L2 SDK), [`algovoi-substrate`](https://github.com/chopmob-cloud/algovoi-substrate) (JCS substrate)._
 <!-- related:end -->
